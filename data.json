@@ -1,9 +1,9 @@
 {
-  "datum": "29.11.",
-  "proteinHeute": 148,
-  "kcalHeute": 1985,
+  "datum": "30.11.",
+  "proteinHeute": 94,
+  "kcalHeute": 1250,
   "proteinZiel": 140,
-  "kcalZiel": 2750,
+  "kcalZiel": 2500,
   "woche": [
     {
       "tag": "Do",
@@ -45,10 +45,17 @@
     "p": 154,
     "k": 2387
   },
-  "datumIso": "2026-11-29",
+  "datumIso": "2026-11-30",
   "serie": 7,
-  "zuletzt": "Milch",
+  "zuletzt": "Nudelsuppe",
   "tage": [
+    {
+      "datumIso": "2026-11-29",
+      "p": 148,
+      "k": 1985,
+      "pZ": 140,
+      "kZ": 2750
+    },
     {
       "datumIso": "2026-11-28",
       "p": 150,
@@ -62,13 +69,6 @@
       "k": 3034,
       "pZ": 140,
       "kZ": 2750
-    },
-    {
-      "datumIso": "2026-11-26",
-      "p": 144,
-      "k": 2635,
-      "pZ": 140,
-      "kZ": 2500
     }
   ]
 }
