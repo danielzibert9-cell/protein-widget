@@ -1,7 +1,7 @@
 {
   "datum": "30.11.",
-  "proteinHeute": 97,
-  "kcalHeute": 1465,
+  "proteinHeute": 132,
+  "kcalHeute": 2595,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -47,7 +47,7 @@
   },
   "datumIso": "2026-11-30",
   "serie": 7,
-  "zuletzt": "Nutella",
+  "zuletzt": "Spaghetti",
   "tage": [
     {
       "datumIso": "2026-11-29",
