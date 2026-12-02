@@ -1,9 +1,9 @@
 {
-  "datum": "01.12.",
-  "proteinHeute": 111,
-  "kcalHeute": 1882,
+  "datum": "02.12.",
+  "proteinHeute": 127,
+  "kcalHeute": 1948,
   "proteinZiel": 140,
-  "kcalZiel": 2900,
+  "kcalZiel": 2500,
   "woche": [
     {
       "tag": "Do",
@@ -45,10 +45,17 @@
     "p": 154,
     "k": 2387
   },
-  "datumIso": "2026-12-01",
+  "datumIso": "2026-12-02",
   "serie": 7,
-  "zuletzt": "Sushi",
+  "zuletzt": "Pizza",
   "tage": [
+    {
+      "datumIso": "2026-12-01",
+      "p": 111,
+      "k": 1882,
+      "pZ": 140,
+      "kZ": 2900
+    },
     {
       "datumIso": "2026-11-30",
       "p": 134,
@@ -62,13 +69,6 @@
       "k": 1985,
       "pZ": 140,
       "kZ": 2750
-    },
-    {
-      "datumIso": "2026-11-28",
-      "p": 150,
-      "k": 3302,
-      "pZ": 140,
-      "kZ": 2500
     }
   ]
 }
