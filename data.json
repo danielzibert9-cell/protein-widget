@@ -1,7 +1,7 @@
 {
   "datum": "02.12.",
-  "proteinHeute": 127,
-  "kcalHeute": 1948,
+  "proteinHeute": 141,
+  "kcalHeute": 2041,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -47,7 +47,7 @@
   },
   "datumIso": "2026-12-02",
   "serie": 7,
-  "zuletzt": "Pizza",
+  "zuletzt": "Joghurt",
   "tage": [
     {
       "datumIso": "2026-12-01",
