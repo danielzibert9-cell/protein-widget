@@ -1,7 +1,7 @@
 {
   "datum": "03.12.",
-  "proteinHeute": 140,
-  "kcalHeute": 2146,
+  "proteinHeute": 143,
+  "kcalHeute": 2306,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -47,7 +47,7 @@
   },
   "datumIso": "2026-12-03",
   "serie": 7,
-  "zuletzt": "Burger",
+  "zuletzt": "Popcorn",
   "tage": [
     {
       "datumIso": "2026-12-02",
