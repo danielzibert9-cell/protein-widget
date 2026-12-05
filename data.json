@@ -1,7 +1,7 @@
 {
   "datum": "05.12.",
-  "proteinHeute": 83,
-  "kcalHeute": 1240,
+  "proteinHeute": 154,
+  "kcalHeute": 2390,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -47,7 +47,7 @@
   },
   "datumIso": "2026-12-05",
   "serie": 7,
-  "zuletzt": "Shake",
+  "zuletzt": "Eier",
   "tage": [
     {
       "datumIso": "2026-12-04",
