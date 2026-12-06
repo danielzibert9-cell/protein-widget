@@ -1,9 +1,9 @@
 {
   "datum": "06.12.",
-  "proteinHeute": 118,
-  "kcalHeute": 1674,
+  "proteinHeute": 155,
+  "kcalHeute": 2349,
   "proteinZiel": 140,
-  "kcalZiel": 2500,
+  "kcalZiel": 2750,
   "woche": [
     {
       "tag": "Do",
@@ -47,7 +47,7 @@
   },
   "datumIso": "2026-12-06",
   "serie": 7,
-  "zuletzt": "Nougat-Bits",
+  "zuletzt": "Fusilli mit Scampis",
   "tage": [
     {
       "datumIso": "2026-12-05",
