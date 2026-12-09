@@ -1,7 +1,7 @@
 {
-  "datum": "08.12.",
-  "proteinHeute": 100,
-  "kcalHeute": 1534,
+  "datum": "09.12.",
+  "proteinHeute": 139,
+  "kcalHeute": 2156,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -45,10 +45,17 @@
     "p": 154,
     "k": 2387
   },
-  "datumIso": "2026-12-08",
+  "datumIso": "2026-12-09",
   "serie": 7,
-  "zuletzt": "Pizza",
+  "zuletzt": "Muffins",
   "tage": [
+    {
+      "datumIso": "2026-12-08",
+      "p": 129,
+      "k": 2384,
+      "pZ": 140,
+      "kZ": 2750
+    },
     {
       "datumIso": "2026-12-07",
       "p": 118,
@@ -62,13 +69,6 @@
       "k": 2349,
       "pZ": 140,
       "kZ": 2750
-    },
-    {
-      "datumIso": "2026-12-05",
-      "p": 163,
-      "k": 2807,
-      "pZ": 140,
-      "kZ": 2500
     }
   ]
 }
