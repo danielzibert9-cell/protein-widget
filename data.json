@@ -1,7 +1,7 @@
 {
-  "datum": "09.12.",
-  "proteinHeute": 139,
-  "kcalHeute": 2156,
+  "datum": "10.12.",
+  "proteinHeute": 76,
+  "kcalHeute": 865,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -45,10 +45,17 @@
     "p": 154,
     "k": 2387
   },
-  "datumIso": "2026-12-09",
-  "serie": 7,
-  "zuletzt": "Muffins",
+  "datumIso": "2026-12-10",
+  "serie": 0,
+  "zuletzt": "Thunfisch",
   "tage": [
+    {
+      "datumIso": "2026-12-09",
+      "p": 139,
+      "k": 2156,
+      "pZ": 140,
+      "kZ": 2500
+    },
     {
       "datumIso": "2026-12-08",
       "p": 129,
@@ -62,13 +69,6 @@
       "k": 2719,
       "pZ": 140,
       "kZ": 2500
-    },
-    {
-      "datumIso": "2026-12-06",
-      "p": 155,
-      "k": 2349,
-      "pZ": 140,
-      "kZ": 2750
     }
   ]
 }
