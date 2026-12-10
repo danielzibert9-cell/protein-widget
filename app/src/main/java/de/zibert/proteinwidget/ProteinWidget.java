@@ -290,6 +290,12 @@ public class ProteinWidget extends AppWidgetProvider {
                 Paint sp = text(TEXT, 11.5f * s, false); shadow(sp, s);
                 c.drawText("🔥 " + serie + (serie == 1 ? " Tag" : " Tage") + " Ziel in Folge", L, y, sp);
             }
+            String next = d.optString("naechstes", "");
+            if (off == 0 && !next.isEmpty()) {
+                y += 20 * s;
+                Paint np = text(TEXT, 11.5f * s, false); shadow(np, s);
+                c.drawText("🏋 Als Nächstes: " + next, L, y, np);
+            }
         } catch (Exception e) {
             c.drawText("FEHLER BEIM LESEN", L, 30 * s, small);
         }
