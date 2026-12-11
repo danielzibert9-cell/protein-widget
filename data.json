@@ -1,7 +1,7 @@
 {
   "datum": "11.12.",
-  "proteinHeute": 87,
-  "kcalHeute": 1534,
+  "proteinHeute": 94,
+  "kcalHeute": 2160,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -47,7 +47,7 @@
   },
   "datumIso": "2026-12-11",
   "serie": 0,
-  "zuletzt": "Lasagne",
+  "zuletzt": "Cookies",
   "tage": [
     {
       "datumIso": "2026-12-10",
