@@ -1,7 +1,7 @@
 {
-  "datum": "10.12.",
-  "proteinHeute": 76,
-  "kcalHeute": 865,
+  "datum": "11.12.",
+  "proteinHeute": 87,
+  "kcalHeute": 1534,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -45,10 +45,17 @@
     "p": 154,
     "k": 2387
   },
-  "datumIso": "2026-12-10",
+  "datumIso": "2026-12-11",
   "serie": 0,
-  "zuletzt": "Thunfisch",
+  "zuletzt": "Lasagne",
   "tage": [
+    {
+      "datumIso": "2026-12-10",
+      "p": 131,
+      "k": 2330,
+      "pZ": 140,
+      "kZ": 2750
+    },
     {
       "datumIso": "2026-12-09",
       "p": 139,
@@ -62,13 +69,6 @@
       "k": 2384,
       "pZ": 140,
       "kZ": 2750
-    },
-    {
-      "datumIso": "2026-12-07",
-      "p": 118,
-      "k": 2719,
-      "pZ": 140,
-      "kZ": 2500
     }
   ],
   "naechstes": "Lower A"
