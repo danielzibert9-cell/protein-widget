@@ -1,7 +1,7 @@
 {
   "datum": "12.12.",
-  "proteinHeute": 132,
-  "kcalHeute": 2285,
+  "proteinHeute": 138,
+  "kcalHeute": 2312,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -47,7 +47,7 @@
   },
   "datumIso": "2026-12-12",
   "serie": 0,
-  "zuletzt": "Thunfischbrot",
+  "zuletzt": "Proteinpulver",
   "tage": [
     {
       "datumIso": "2026-12-11",
