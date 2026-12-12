@@ -1,7 +1,7 @@
 {
-  "datum": "11.12.",
-  "proteinHeute": 94,
-  "kcalHeute": 2160,
+  "datum": "12.12.",
+  "proteinHeute": 72,
+  "kcalHeute": 1425,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -45,10 +45,17 @@
     "p": 154,
     "k": 2387
   },
-  "datumIso": "2026-12-11",
+  "datumIso": "2026-12-12",
   "serie": 0,
-  "zuletzt": "Cookies",
+  "zuletzt": "Hash Browns",
   "tage": [
+    {
+      "datumIso": "2026-12-11",
+      "p": 94,
+      "k": 2160,
+      "pZ": 140,
+      "kZ": 2500
+    },
     {
       "datumIso": "2026-12-10",
       "p": 131,
@@ -62,13 +69,6 @@
       "k": 2156,
       "pZ": 140,
       "kZ": 2500
-    },
-    {
-      "datumIso": "2026-12-08",
-      "p": 129,
-      "k": 2384,
-      "pZ": 140,
-      "kZ": 2750
     }
   ],
   "naechstes": "Lower A"
