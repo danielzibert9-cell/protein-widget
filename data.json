@@ -1,7 +1,7 @@
 {
-  "datum": "12.12.",
-  "proteinHeute": 138,
-  "kcalHeute": 2312,
+  "datum": "13.12.",
+  "proteinHeute": 84,
+  "kcalHeute": 1066,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -45,10 +45,17 @@
     "p": 154,
     "k": 2387
   },
-  "datumIso": "2026-12-12",
+  "datumIso": "2026-12-13",
   "serie": 0,
-  "zuletzt": "Proteinpulver",
+  "zuletzt": "Spaghetti",
   "tage": [
+    {
+      "datumIso": "2026-12-12",
+      "p": 138,
+      "k": 2312,
+      "pZ": 140,
+      "kZ": 2500
+    },
     {
       "datumIso": "2026-12-11",
       "p": 122,
@@ -62,13 +69,6 @@
       "k": 2330,
       "pZ": 140,
       "kZ": 2750
-    },
-    {
-      "datumIso": "2026-12-09",
-      "p": 139,
-      "k": 2156,
-      "pZ": 140,
-      "kZ": 2500
     }
   ],
   "naechstes": "Lower A"
