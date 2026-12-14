@@ -1,7 +1,7 @@
 {
   "datum": "14.12.",
-  "proteinHeute": 101,
-  "kcalHeute": 1790,
+  "proteinHeute": 131,
+  "kcalHeute": 2440,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -42,12 +42,12 @@
     }
   ],
   "schnitt": {
-    "p": 125,
-    "k": 2280
+    "p": 129,
+    "k": 2372
   },
   "datumIso": "2026-12-14",
   "serie": 0,
-  "zuletzt": "Blätterteigtasche",
+  "zuletzt": "Linsen-Couscous-Eintopf",
   "tage": [
     {
       "datumIso": "2026-12-13",
