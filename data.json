@@ -1,7 +1,7 @@
 {
-  "datum": "13.12.",
-  "proteinHeute": 114,
-  "kcalHeute": 2067,
+  "datum": "14.12.",
+  "proteinHeute": 101,
+  "kcalHeute": 1790,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -42,13 +42,20 @@
     }
   ],
   "schnitt": {
-    "p": 154,
-    "k": 2387
+    "p": 125,
+    "k": 2280
   },
-  "datumIso": "2026-12-13",
+  "datumIso": "2026-12-14",
   "serie": 0,
-  "zuletzt": "Dampfnudeln mit Vanillesauce",
+  "zuletzt": "Blätterteigtasche",
   "tage": [
+    {
+      "datumIso": "2026-12-13",
+      "p": 114,
+      "k": 2067,
+      "pZ": 140,
+      "kZ": 2750
+    },
     {
       "datumIso": "2026-12-12",
       "p": 138,
@@ -62,13 +69,6 @@
       "k": 2918,
       "pZ": 140,
       "kZ": 2500
-    },
-    {
-      "datumIso": "2026-12-10",
-      "p": 131,
-      "k": 2330,
-      "pZ": 140,
-      "kZ": 2750
     }
   ],
   "naechstes": "Lower A"
