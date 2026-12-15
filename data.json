@@ -1,7 +1,7 @@
 {
   "datum": "15.12.",
-  "proteinHeute": 133,
-  "kcalHeute": 2315,
+  "proteinHeute": 163,
+  "kcalHeute": 2865,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -42,12 +42,12 @@
     }
   ],
   "schnitt": {
-    "p": 130,
-    "k": 2363
+    "p": 134,
+    "k": 2441
   },
   "datumIso": "2026-12-15",
   "serie": 0,
-  "zuletzt": "Dampfnudel",
+  "zuletzt": "Chinesische Nudelschüssel",
   "tage": [
     {
       "datumIso": "2026-12-14",
