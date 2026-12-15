@@ -1,7 +1,7 @@
 {
-  "datum": "14.12.",
-  "proteinHeute": 131,
-  "kcalHeute": 2440,
+  "datum": "15.12.",
+  "proteinHeute": 133,
+  "kcalHeute": 2315,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -42,13 +42,20 @@
     }
   ],
   "schnitt": {
-    "p": 129,
-    "k": 2372
+    "p": 130,
+    "k": 2363
   },
-  "datumIso": "2026-12-14",
+  "datumIso": "2026-12-15",
   "serie": 0,
-  "zuletzt": "Linsen-Couscous-Eintopf",
+  "zuletzt": "Dampfnudel",
   "tage": [
+    {
+      "datumIso": "2026-12-14",
+      "p": 131,
+      "k": 2440,
+      "pZ": 140,
+      "kZ": 2500
+    },
     {
       "datumIso": "2026-12-13",
       "p": 114,
@@ -60,13 +67,6 @@
       "datumIso": "2026-12-12",
       "p": 138,
       "k": 2312,
-      "pZ": 140,
-      "kZ": 2500
-    },
-    {
-      "datumIso": "2026-12-11",
-      "p": 122,
-      "k": 2918,
       "pZ": 140,
       "kZ": 2500
     }
