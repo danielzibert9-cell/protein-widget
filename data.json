@@ -1,7 +1,7 @@
 {
-  "datum": "15.12.",
-  "proteinHeute": 163,
-  "kcalHeute": 2865,
+  "datum": "16.12.",
+  "proteinHeute": 142,
+  "kcalHeute": 2569,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -45,10 +45,17 @@
     "p": 134,
     "k": 2441
   },
-  "datumIso": "2026-12-15",
-  "serie": 0,
-  "zuletzt": "Chinesische Nudelschüssel",
+  "datumIso": "2026-12-16",
+  "serie": 1,
+  "zuletzt": "Pizza",
   "tage": [
+    {
+      "datumIso": "2026-12-15",
+      "p": 163,
+      "k": 2865,
+      "pZ": 140,
+      "kZ": 2750
+    },
     {
       "datumIso": "2026-12-14",
       "p": 131,
@@ -62,14 +69,8 @@
       "k": 2067,
       "pZ": 140,
       "kZ": 2750
-    },
-    {
-      "datumIso": "2026-12-12",
-      "p": 138,
-      "k": 2312,
-      "pZ": 140,
-      "kZ": 2500
     }
   ],
-  "naechstes": "Lower B"
+  "naechstes": "Lower B",
+  "aktualisiert": "21:55"
 }
