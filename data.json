@@ -1,7 +1,7 @@
 {
   "datum": "17.12.",
-  "proteinHeute": 80,
-  "kcalHeute": 1329,
+  "proteinHeute": 89,
+  "kcalHeute": 1554,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
@@ -37,8 +37,8 @@
     },
     {
       "tag": "Do",
-      "p": 80,
-      "k": 1329
+      "p": 89,
+      "k": 1554
     }
   ],
   "schnitt": {
@@ -72,5 +72,5 @@
     }
   ],
   "naechstes": "Lower B",
-  "aktualisiert": "17:49"
+  "aktualisiert": "17:50"
 }
