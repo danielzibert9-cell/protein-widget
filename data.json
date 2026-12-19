@@ -1,20 +1,10 @@
 {
-  "datum": "17.12.",
-  "proteinHeute": 89,
-  "kcalHeute": 1554,
+  "datum": "19.12.",
+  "proteinHeute": 52,
+  "kcalHeute": 639,
   "proteinZiel": 140,
   "kcalZiel": 2500,
   "woche": [
-    {
-      "tag": "Fr",
-      "p": 123,
-      "k": 2918
-    },
-    {
-      "tag": "Sa",
-      "p": 138,
-      "k": 2312
-    },
     {
       "tag": "So",
       "p": 114,
@@ -37,40 +27,50 @@
     },
     {
       "tag": "Do",
-      "p": 89,
-      "k": 1554
+      "p": 119,
+      "k": 2544
+    },
+    {
+      "tag": "Fr",
+      "p": 180,
+      "k": 3621
+    },
+    {
+      "tag": "Sa",
+      "p": 52,
+      "k": 639
     }
   ],
   "schnitt": {
-    "p": 135,
-    "k": 2523
+    "p": 141,
+    "k": 2654
   },
-  "datumIso": "2026-12-17",
-  "serie": 2,
-  "zuletzt": "Eis",
+  "datumIso": "2026-12-19",
+  "serie": 1,
+  "zuletzt": "Fertigsuppe",
   "tage": [
+    {
+      "datumIso": "2026-12-18",
+      "p": 180,
+      "k": 3621,
+      "pZ": 140,
+      "kZ": 2500
+    },
+    {
+      "datumIso": "2026-12-17",
+      "p": 119,
+      "k": 2544,
+      "pZ": 140,
+      "kZ": 2750
+    },
     {
       "datumIso": "2026-12-16",
       "p": 144,
       "k": 2731,
       "pZ": 140,
       "kZ": 2500
-    },
-    {
-      "datumIso": "2026-12-15",
-      "p": 163,
-      "k": 2865,
-      "pZ": 140,
-      "kZ": 2750
-    },
-    {
-      "datumIso": "2026-12-14",
-      "p": 131,
-      "k": 2440,
-      "pZ": 140,
-      "kZ": 2500
     }
   ],
   "naechstes": "Lower B",
-  "aktualisiert": "17:50"
+  "aktualisiert": "12:36"
 }
