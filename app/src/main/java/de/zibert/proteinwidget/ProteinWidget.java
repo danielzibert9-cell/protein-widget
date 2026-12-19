@@ -26,7 +26,7 @@ import java.util.Locale;
 public class ProteinWidget extends AppWidgetProvider {
 
     static final String DATA_URL =
-        "https://raw.githubusercontent.com/danielzibert9-cell/protein-widget/main/data.json";
+        "https://daniel-tracker.danielzibert9.workers.dev/d/8eacf0b71c754ad3acefe0d96823f364";
     static final String ACTION_REFRESH = "de.zibert.proteinwidget.REFRESH";
 
     static final int GREEN = Color.rgb(74, 222, 128);
